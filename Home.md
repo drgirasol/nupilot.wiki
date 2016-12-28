@@ -1,5 +1,3 @@
-Welcome to the nupilot wiki!
-
 # Modules
 A ship can use one of the following auto-pilot modules.
 ## Collector
