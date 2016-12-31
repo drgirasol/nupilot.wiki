@@ -1,2 +1,2 @@
 # Modules
-When at a planet owned by the player, a ship can use one of the following auto-pilot modules.
+When at a player owned planet, a ship can use an [auto-pilot module](https://github.com/drgirasol/nupilot/wiki/Modules).
