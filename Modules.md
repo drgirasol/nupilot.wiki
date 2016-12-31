@@ -1,3 +1,5 @@
+> "We won't turn you into a drone. You're much too valuable to us with your individuality intact. But you've left humanity behind. Try to abandon their petty emotions as well. Fear... anger... vanity... They've corrupted you. But the damage can be repaired."
+
 ## Collector
 When activated, the ship will collect minerals (all, dur, tri, mol), fuel (neu), supplies (sup), megacredits (mcs) or clans (cla) and deliver them to the planet where the module was activated.
 * [Detailed description](https://github.com/drgirasol/nupilot/wiki/Collector)
