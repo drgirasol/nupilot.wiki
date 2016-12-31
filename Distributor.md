@@ -11,5 +11,12 @@ Auto-pilot ships (APS) using the distributor module primarily search for planets
 ###Priority Options
 
 * neu
+ * minimum amount each planet should have available: 100
+ * toDo: minimum amount each planet should have available each turn for x turns
+ * toDo: classification of planets in regard of tactical value (e.g. border planets vs. core planets)
 * mcs
+ * considering the auto-build settings, we can calculate the required amount of megacredits that would be necessary to build corresponding structures
+ * since megacredits have no mass, there is no minimum cargo capacity restriction when selecting potential destinations
 * cla
+ * a number of colonist clans is required to maintain structures, to collect taxes from natives and supplies from bovinoids, above that is excess
+ * toDo: at what point is taxation of colonists (really) useful? 
