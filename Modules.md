@@ -4,6 +4,7 @@ When activated, the ship will collect minerals (all, dur, tri, mol), fuel (neu),
 
 ## Distributor
 When activated, the ship will distribute free fuel (neu), megacredits (mcs) or clans (cla) to player planets that are characterized by a deficiency in the corresponding object.
+* [Detailed description](https://github.com/drgirasol/nupilot/wiki/Distributor)
 ## Expander
 When activated, the ship will start colonizing unowned planets.
 ## Alchemist (Merlin)
