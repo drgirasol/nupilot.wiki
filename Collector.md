@@ -7,11 +7,11 @@ Auto-pilot ships (APS) using the collector module have a fixed base to which a s
 * any planet inside or close to a minefield or close to a planet or ship of an enemy will not be approached
 ### Priority Options
 * all
-** considers amount of all building resources (dur, tri, mol) when looking for potential destinations
-** will load resources in a sequence reflecting the situation at base (i.e. load first what is most scarce)
+ * considers amount of all building resources (dur, tri, mol) when looking for potential destinations
+ * will load resources in a sequence reflecting the situation at base (i.e. load first what is most scarce)
 * dur, tri, mol
-** considers only amount of specified resource when looking for potential destinations
-** always load specified resource first but fill available room with other building resources as well
+ * considers only amount of specified resource when looking for potential destinations
+ * always load specified resource first but fill available room with other building resources as well
 * sup
 * mcs
 * cla
