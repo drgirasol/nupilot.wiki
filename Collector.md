@@ -2,6 +2,7 @@
 
 Auto-pilot ships (APS) using the **collector module** have a fixed base to which a selected resource will be transported.
 ### General behavior
+* [general settings](https://github.com/drgirasol/nupilot/wiki/General-Settings)
 * fixed base planet (=sink)
 * sources are planets with available resources 
  * excluding base planets of other APS and planets with a star base
