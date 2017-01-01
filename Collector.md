@@ -6,11 +6,6 @@ Auto-pilot ships (APS) using the **collector module** have a fixed base to which
 * sources are planets with available resources 
  * excluding base planets of other APS and planets with a star base
 * only planets with sufficient resources (e.g. 75 % of available cargo capacity) are potential destinations
-* the route to the destination will be indirect (planet hoping)
-* any planet inside or close to a minefield or close to a planet or ship of an enemy will not be approached
-* toDo: Determination of the maximal range of a mission, by considering 
- * all collector APS active within that range (+)
- * available resources within that range (-)
 
 ### Priority Options
 * all
