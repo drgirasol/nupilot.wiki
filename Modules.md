@@ -1,3 +1,5 @@
+Beside special functions covered by modules, an auto-pilot ship (APS) has certain general settings.
+
 > "We won't turn you into a drone. You're much too valuable to us with your individuality intact. But you've left humanity behind. Try to abandon their petty emotions as well. Fear... anger... vanity... They've corrupted you. But the damage can be repaired."
 
 ## Collector
