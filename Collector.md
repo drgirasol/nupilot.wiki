@@ -1,7 +1,7 @@
 > "This is the captain. We have a little problem with our entry sequence, so we may experience some slight turbulence and then - explode."
 
 Auto-pilot ships (APS) using the **collector module** have a fixed base to which a selected resource will be transported.
-### General behavior
+### General Behavior
 * [general settings](https://github.com/drgirasol/nupilot/wiki/General-Settings)
 * fixed base planet (=sink)
 * sources are planets with available resources 
