@@ -2,7 +2,7 @@
 
 Auto-pilot ships (APS) using the **distributor module** primarily search for planets with excess resources (sources) and deliver them to places where they lack (sinks). The planet on which the module is initiated can be considered a fall-back base. In certain situations, the APS will return to this planet.
 
-###General Settings
+###General Behaviour
 
 * [general settings](https://github.com/drgirasol/nupilot/wiki/General-Settings)
 * fall-back base
