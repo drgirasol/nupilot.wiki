@@ -20,4 +20,4 @@ Auto-pilot ships (APS) using the **collector module** have a fixed base to which
 * mcs
  * cargo capacity is not considered in regard of potential destination
 * cla
- * all planets having excess of clans are considered as potential destinations
+ * all planets having excess of clans are considered potential destinations
