@@ -3,7 +3,7 @@
 Auto-pilot ships (APS) using the **collector module** have a fixed base to which a selected resource will be transported.
 ### General behavior
 * fixed base planet (=sink)
-* sources are planets with available resources (excluding base planets of other APS)
+* sources are planets with available resources (excluding base planets of other APS and planets with a starbase)
 * only planets with sufficient resources (e.g. 75 % of available cargo capacity) are potential destinations
 * the route to the destination will be indirect (planet hoping)
 * any planet inside or close to a minefield or close to a planet or ship of an enemy will not be approached
