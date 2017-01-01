@@ -1,3 +1,5 @@
+A userscript providing basic ship AI capabilities for players @ [planets.nu](http://planets.nu/)
+
 > "To any vessels within range - I hope this message reaches you. I'm an HD25 isomorphic projection. There's been an accident. My crew is dead; I'm alone. Please, help me!"
 
 ## Modules
