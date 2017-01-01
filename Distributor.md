@@ -4,6 +4,7 @@ Auto-pilot ships (APS) using the **distributor module** primarily search for pla
 
 ###General Settings
 
+* [general settings](https://github.com/drgirasol/nupilot/wiki/General-Settings)
 * fall-back base
 * sources are planets with excess resources (excluding base planets of other APS)
 * only planets with sufficient resources (e.g. 50 % of available cargo capacity) are potential destinations
