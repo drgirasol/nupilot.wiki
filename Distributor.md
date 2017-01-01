@@ -1,3 +1,5 @@
+> "Alien life form. Looks like it's been dead a long time. Fossilized. Looks like it's growing out of the chair. Bones are bent outward, like he exploded from inside."
+
 Auto-pilot ships (APS) using the distributor module primarily search for planets with excess resources (sources) and deliver them to places where they lack (sinks). The planet on which the module is initiated can be considered a fall-back base. In certain situations, the APS will return to this planet.
 
 ###General behavior
