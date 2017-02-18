@@ -12,9 +12,12 @@ Auto-pilot ships (APS) using the **distributor module** primarily search for pla
 ###Priority Options
 
 * neu
- * minimum amount each planet should have available: 100
- * toDo: minimum amount each planet should have available each turn for x turns
- * toDo: classification of planets in regard of tactical value (e.g. border planets vs. core planets)
+ * minimum amount each planet should have available: 
+  * 150 default
+  * +400 if planet with starbase
+  * +400 if alchemy ship at planet
+  * +amount required by APS with insufficient fuel
+ * toDo: classification of planets in regard of tactical value (e.g. border planets vs. core planets) and behaviour change accordingly
 * mcs
  * considering the auto-build settings, we can calculate the required amount of megacredits that would be necessary to build corresponding structures
  * since megacredits have no mass, there is no minimum cargo capacity restriction when selecting potential destinations
