@@ -8,7 +8,7 @@ Auto-pilot ships (APS) using the **distributor module** primarily search for pla
 * [selection of the primary destination](https://github.com/drgirasol/nupilot/wiki/Distributor:-Primary-Destination)
 * [selection of the secondary destination](https://github.com/drgirasol/nupilot/wiki/Distributor:-Secondary-Destination)
 * a distributor always tries to make good any other deficiency of the primary destination as well
-* a fuel distributor currently (test) makes good the deficiency of any other planet that it encounters on its way to the primary destination
+* a fuel distributor currently (test) makes good the deficiency of any other planet that it encounters on its way to the primary destination (only if the deficiency is not already part of  a mission)
 * fall-back base
 
 ###Priority Options
