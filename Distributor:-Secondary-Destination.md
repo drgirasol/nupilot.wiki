@@ -1,0 +1,2 @@
+When a distributor is activated and a primary destination has been selected, the required amount of the object of interest (e.g. fuel) is known. If the planet at the current position provides enough excess of that object, it will be loaded and proceeded to the primary destination. In case there is not enough available, a planet with sufficient excess is determined.
+If there are more than one planet with sufficient excess, the one closest to the primary destination is selected.
