@@ -13,9 +13,9 @@ Auto-pilot ships (APS) using the **distributor module** primarily search for pla
 
 * neu
  * minimum amount each planet should have available: 
-   * 150 default
-   * (+)400 if planet with starbase
-   * +400 if alchemy ship at planet
+   * 150 default 
+    * +400 if planet with starbase 
+   * +400 if alchemy ship at planet 
    * +amount required by APS with insufficient fuel
  * toDo: classification of planets in regard of tactical value (e.g. border planets vs. core planets) and behaviour change accordingly
 * mcs
