@@ -5,7 +5,7 @@ Auto-pilot ships (APS) using the **collector module** have a fixed base to which
 * [general settings](https://github.com/drgirasol/nupilot/wiki/General-Settings)
 * fixed base planet (=sink)
 * sources are planets with available resources 
- * excluding base planets of other APS (unless the resource of interest is not of interest to the other APS)
+ * excluding base planets of other APS, unless planet is marked as hub (note contains: "nup:hub")
  * excluding planets with a star base unless planet is marked as fortress (note contains: "nup:fort")
 * only planets with sufficient resources (e.g. 75 % of available cargo capacity) are potential destinations
 
