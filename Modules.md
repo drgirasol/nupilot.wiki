@@ -14,3 +14,5 @@ When activated, the ship will distribute free fuel (neu), megacredits (mcs) or c
 When activated, the ship will start colonizing unowned planets.
 ## Alchemist (Merlin)
 When activated, the ship will load supplies and unload minerals.
+## Terraformer
+When activated, the ship will approach planets it can terraform.
