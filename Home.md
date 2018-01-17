@@ -11,5 +11,5 @@ When at a (player owned) planet, one of several [auto-pilot modules](https://git
 To [activate or deactivate](https://github.com/drgirasol/nupilot/wiki/Activation) an auto-pilot module use the ship screen.
 
 ## Visual Accessoires
-* [Planetary indicators](https://github.com/drgirasol/nupilot/wiki/)
-* Vessel indicators
+* [Planet indicators](https://github.com/drgirasol/nupilot/wiki/indicators_planet)
+* [Ship indicators](https://github.com/drgirasol/nupilot/wiki/indicators_ship)
