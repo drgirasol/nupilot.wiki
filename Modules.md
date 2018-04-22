@@ -31,7 +31,3 @@ When activated, the ship will use its special mission to gather MCs. The pilot w
 ## Alchemist (Merlin)
 When activated, the ship will load supplies and unload minerals.
 * [Detailed description](https://github.com/drgirasol/nupilot/wiki/Alchemist)
-
-## Terraformer
-When activated, the ship will approach planets it can terraform.
-* [Detailed description](https://github.com/drgirasol/nupilot/wiki/Terraformer)
