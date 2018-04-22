@@ -13,3 +13,6 @@ To [activate or deactivate](https://github.com/drgirasol/nupilot/wiki/Activation
 ## Visual Accessoires
 * [Planet indicators](https://github.com/drgirasol/nupilot/wiki/Planet-Indicators)
 * [Ship indicators](https://github.com/drgirasol/nupilot/wiki/Ship-Indicators)
+
+## Planetary Manager
+The [planetary manager](https://github.com/drgirasol/nupilot/wiki/Planetary-Manager) deals with taxation and structural development.
