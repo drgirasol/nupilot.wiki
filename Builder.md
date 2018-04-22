@@ -1,9 +1,9 @@
 ## Builder Modes
 * Planetary Development
- * building structures: mines, factories, defense posts
- * secure population benefits: taxes, supplies
+  * building structures: mines, factories, defense posts
+  * secure population benefits: taxes, supplies
 * Orbital Development
- * building starbases
+  * building starbases
 ## Finding Construction Sites
 To find a construction site, the planets populations, taxation and structure targets are taken into consideration. 
 * If auto-build targets are set (either manually or by the planetary manager) and there is a difference between present structures and structures to be built, the Builder will recognize the deficiency and includes the planet as potential construction site. 
