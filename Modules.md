@@ -2,7 +2,7 @@ Beside special functions covered by modules, an auto-pilot ship (APS) has certai
 
 > "We won't turn you into a drone. You're much too valuable to us with your individuality intact. But you've left humanity behind. Try to abandon their petty emotions as well. Fear... anger... vanity... They've corrupted you. But the damage can be repaired."
 
-Available modules: [Alchemist](https://github.com/drgirasol/nupilot/wiki/Alchemist), [Collector](https://github.com/drgirasol/nupilot/wiki/Collector), [Distributor](https://github.com/drgirasol/nupilot/wiki/Distributor), [Expander](https://github.com/drgirasol/nupilot/wiki/Expander), [Terraformer](https://github.com/drgirasol/nupilot/wiki/Terraformer), [Builder](https://github.com/drgirasol/nupilot/wiki/Builder)
+Available modules: [Alchemist](https://github.com/drgirasol/nupilot/wiki/Alchemist), [Collector](https://github.com/drgirasol/nupilot/wiki/Collector), [Distributor](https://github.com/drgirasol/nupilot/wiki/Distributor), [Expander](https://github.com/drgirasol/nupilot/wiki/Expander), [Terraformer](https://github.com/drgirasol/nupilot/wiki/Terraformer), [Builder](https://github.com/drgirasol/nupilot/wiki/Builder), [Hizzzer](https://github.com/drgirasol/nupilot/wiki/Hizzzer)
 
 ## Collector
 When activated, the ship will collect minerals (all, dur, tri, mol), fuel (neu), supplies (sup), megacredits (mcs) or clans (cla) and deliver them to the planet where the module was activated.
