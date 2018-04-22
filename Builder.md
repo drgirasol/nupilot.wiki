@@ -1,8 +1,8 @@
 ## Builder Modes
-* Planetary Development
+* Planetary Development (stb)
   * building structures: mines, factories, defense posts
   * secure population benefits: taxes, supplies
-* Orbital Development
+* Orbital Development (bab)
   * building starbases
 ## Finding Construction Sites
 To find a construction site, the planets populations, taxation and structure targets are taken into consideration. 
