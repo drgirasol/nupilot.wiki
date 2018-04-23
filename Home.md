@@ -5,7 +5,8 @@ nuPilot is a userscript providing different basic ship routines for players @ [p
 > "To any vessels within range - I hope this message reaches you. I'm an HD25 isomorphic projection. There's been an accident. My crew is dead; I'm alone. Please, help me!"
 
 ## Modules
-When at a (player owned) planet, one of several [auto-pilot modules](https://github.com/drgirasol/nupilot/wiki/Modules) can be activated.
+When at a (player owned) planet, one of several [auto-pilot modules](https://github.com/drgirasol/nupilot/wiki/Modules) can be activated:
+[Alchemist](https://github.com/drgirasol/nupilot/wiki/Alchemist), [Collector](https://github.com/drgirasol/nupilot/wiki/Collector), [Distributor](https://github.com/drgirasol/nupilot/wiki/Distributor), [Expander](https://github.com/drgirasol/nupilot/wiki/Expander), [Terraformer](https://github.com/drgirasol/nupilot/wiki/Terraformer), [Builder](https://github.com/drgirasol/nupilot/wiki/Builder), [Hizzzer](https://github.com/drgirasol/nupilot/wiki/Hizzzer)
 
 ## Activation / Deactivation
 To [activate or deactivate](https://github.com/drgirasol/nupilot/wiki/Activation) an auto-pilot module use the ship screen.
