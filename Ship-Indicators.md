@@ -6,16 +6,16 @@
 * Cloaking Ships
 ## Auto Pilot Ships
 
-![APS at planet](https://album.apartofnature.org/img/nuPilot/ship-indicator-aps_at_planet.png)
+![APS at planet](https://album.apartofnature.org/img/nuPilot/ship-indicator-aps%20at%20planet.png)
 
-![APS in space](https://album.apartofnature.org/img/nuPilot/ship-indicator-aps in space.png)
+![APS in space](https://album.apartofnature.org/img/nuPilot/ship-indicator-aps%20in%20space.png)
 ## Idle Ships
 
-![APS idle at planet](https://album.apartofnature.org/img/nuPilot/ship-indicator-aps idle at planet.png)
+![APS idle at planet](https://album.apartofnature.org/img/nuPilot/ship-indicator-aps%20idle%20at%20planet.png)
 
-![Idle ship at planet](https://album.apartofnature.org/img/nuPilot/ship-indicator-idle at planet.png)
+![Idle ship at planet](https://album.apartofnature.org/img/nuPilot/ship-indicator-idle%20at%20planet.png)
 ## Robbed Ships
 ## RGA Ships
 ## Cloaking Ships
 
-![Cloaked ship in space](https://album.apartofnature.org/img/nuPilot/ship-indicator-cloaked in space.png)
+![Cloaked ship in space](https://album.apartofnature.org/img/nuPilot/ship-indicator-cloaked%20in%20space.png)
