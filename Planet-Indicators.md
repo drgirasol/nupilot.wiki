@@ -4,3 +4,4 @@
 * Idle Starbase
 * Forts
   * Defense Status
+* Auto Pilot Base
