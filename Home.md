@@ -15,5 +15,6 @@ To [activate or deactivate](https://github.com/drgirasol/nupilot/wiki/Activation
 The [planetary manager](https://github.com/drgirasol/nupilot/wiki/Planetary-Manager) deals with taxation and structural development.
 
 ## Visual Accessoires
+I highly recommend using [Redraw & Filter](https://chmeee.org/#planets.nu/RedrawAndFilter), since I base my developments on the resulting view of the planets map.
 * [Planet indicators](https://github.com/drgirasol/nupilot/wiki/Planet-Indicators)
 * [Ship indicators](https://github.com/drgirasol/nupilot/wiki/Ship-Indicators)
