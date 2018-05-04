@@ -1,3 +1,5 @@
+The following settings are accessible in the planets Dashboard:
+
 * Display planetary info and indicators
 * Display ship indicators
 * Planetary manager
