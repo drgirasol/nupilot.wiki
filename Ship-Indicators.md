@@ -6,7 +6,7 @@
 * Cloaking Ships
 ## Auto Pilot Ships
 
-![APS at planet](https://album.apartofnature.org/img/nuPilot/ship-indicator-aps at planet.png)
+![APS at planet](https://album.apartofnature.org/img/nuPilot/ship-indicator-aps_at_planet.png)
 
 ![APS in space](https://album.apartofnature.org/img/nuPilot/ship-indicator-aps in space.png)
 ## Idle Ships
