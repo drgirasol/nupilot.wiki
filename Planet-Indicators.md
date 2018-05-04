@@ -1,1 +1,3 @@
-...detailed information
+## Summary
+* Minerals
+* Native Population
