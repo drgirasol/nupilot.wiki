@@ -1,6 +1,6 @@
 ## Missions
-![Planetary Manager Button](https://album.apartofnature.org/img/planetarymng-APC.png)
-![Planetary Manager Missions](https://album.apartofnature.org/img/planetarymng-missions.png)
+![Planetary Manager Button](https://album.apartofnature.org/img/nuPilot/planetarymng-APC.png)
+![Planetary Manager Missions](https://album.apartofnature.org/img/nuPilot/planetarymng-missions.png)
 * Defense Manager
   * build starbase (SB): Marks the planet as construction site, thus as potential mission destination for Builders
   * fortify: Marks the planet as high priority planet. 
