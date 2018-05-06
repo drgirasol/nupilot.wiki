@@ -5,7 +5,7 @@ Beside special functions covered by modules, an auto-pilot ship (APS) has certai
 Available modules: [Alchemist](https://github.com/drgirasol/nupilot/wiki/Alchemist), [Collector](https://github.com/drgirasol/nupilot/wiki/Collector), [Distributor](https://github.com/drgirasol/nupilot/wiki/Distributor), [Expander](https://github.com/drgirasol/nupilot/wiki/Expander), [Terraformer](https://github.com/drgirasol/nupilot/wiki/Terraformer), [Builder](https://github.com/drgirasol/nupilot/wiki/Builder), [Hizzzer](https://github.com/drgirasol/nupilot/wiki/Hizzzer)
 
 ## Collector
-When activated, the ship will collect minerals (all, dur, tri, mol), fuel (neu), supplies (sup), megacredits (mcs) or clans (cla) and deliver them to the planet where the module was activated.
+When activated, the ship will collect minerals (dur, tri, mol), fuel (neu), supplies (sup), megacredits (mcs) or clans (cla) and deliver them to the planet where the module was activated.
 * [Detailed description](https://github.com/drgirasol/nupilot/wiki/Collector)
 
 ## Distributor
