@@ -1,1 +1,1 @@
-...detailed information
+Alchemist currently only operate at the planet where they have been activated.
