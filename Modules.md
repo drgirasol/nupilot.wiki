@@ -4,30 +4,30 @@ Beside special functions covered by modules, an auto-pilot ship (APS) has certai
 
 Available modules: [Alchemist](https://github.com/drgirasol/nupilot/wiki/Alchemist), [Collector](https://github.com/drgirasol/nupilot/wiki/Collector), [Distributor](https://github.com/drgirasol/nupilot/wiki/Distributor), [Expander](https://github.com/drgirasol/nupilot/wiki/Expander), [Terraformer](https://github.com/drgirasol/nupilot/wiki/Terraformer), [Builder](https://github.com/drgirasol/nupilot/wiki/Builder), [Hizzzer](https://github.com/drgirasol/nupilot/wiki/Hizzzer)
 
-## Collector
+## Collector (stable)
 When activated, the ship will collect minerals (dur, tri, mol), fuel (neu), supplies (sup), megacredits (mcs) or clans (cla) and deliver them to the planet where the module was activated.
 * [Detailed description](https://github.com/drgirasol/nupilot/wiki/Collector)
 
-## Distributor
+## Distributor (stable)
 When activated, the ship will distribute free fuel (neu) or clans (cla) to planets that are characterized by a deficiency in the corresponding object.
 * [Detailed description](https://github.com/drgirasol/nupilot/wiki/Distributor)
 
-## Builder
+## Builder (experimental)
 When activated, the ship will search for a planet to build planetary structures (stb) or a starbase (bab).
 * [Detailed description](https://github.com/drgirasol/nupilot/wiki/Builder)
 
-## Expander
+## Expander (stable)
 When activated, the ship will start colonizing unowned planets.
 * [Detailed description](https://github.com/drgirasol/nupilot/wiki/Expander)
 
-## Terraformer
+## Terraformer (stable)
 When activated, the ship will search for a hot or cool planet to use its special ability to terraform the planet.
 * [Detailed description](https://github.com/drgirasol/nupilot/wiki/Terraformer)
 
-## Hizzzer (Lizard)
+## Hizzzer (experimental)
 When activated, the ship will use its special mission to gather MCs. The pilot will look for a planet where the mission can be applied most effectively and return gathered money to the base.
 * [Detailed description](https://github.com/drgirasol/nupilot/wiki/Hizzzer)
 
-## Alchemist (Merlin)
-When activated, the ship will load supplies and unload minerals.
+## Alchemist (stable)
+When activated, the ship will load materials to generate minerals (Merlin) or fuel (Refinery) and unload the corresponding product.
 * [Detailed description](https://github.com/drgirasol/nupilot/wiki/Alchemist)
