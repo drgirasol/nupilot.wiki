@@ -18,5 +18,5 @@ The following settings can be accessed through the dashboard (nuPilot >>):
 ## Distributor Settings
 * Scope Range
   * Auto: see [distributor details](https://github.com/drgirasol/nupilot/wiki/Distributor)
-  * Range: The radius in light years around the current ship location in which the nuPilot will look for resources.
+  * Range: The radius in light years around the current ship location where the nuPilot will look for resources.
 * Minimum Capacity: The minimum capacity (cargo / fuel / megacredits) a nuPilot should use for a mission. 1 for 100 % (only distribute full cargo loads), 0.9 for 90 %, etc.
