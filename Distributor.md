@@ -17,7 +17,7 @@ Auto-pilot ships (APS) using the **distributor module** search for planets with 
 
 **Which sink planet will be selected?**
 * Sink determination
-  * All planets that are at least in demand of the minimum capacity of the selected resource are considered as potential sinks and are categorized into two groups:
+  * All planets that are at least in demand of the minimum capacity of the selected resource are considered potential sinks and are categorized into two groups:
     1. Those that are within scope range
     2. Those that are outside the scope range
   * Each group is sorted by turn-distance - from closest to furthest.
@@ -28,7 +28,10 @@ Auto-pilot ships (APS) using the **distributor module** search for planets with 
 
 **Which source planet will be selected?**
 * Source determination
-  * Any planet that offers excess of the resource in demand at the sink is considered a potential source.
+  * Planets that offer excess of the resource in demand at the sink planet are considered potential sources and are categorized in two groups:
+    1. Those that offer excess that will satisfy the demand of the sink
+    2. Those that offer excess that won't satisfy the demand, but the excess fits or surmounts the minimum capacity
+  
 
   * The first planet that passes subsequent tests (security, mission conflicts), will be selected as mission destination.
 
