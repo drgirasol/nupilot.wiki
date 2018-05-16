@@ -5,6 +5,9 @@ Auto-pilot ships (APS) using the **collector module** have a fixed base to which
 * Focus on Neutronium, Duranium, Tritanium, Molybdenum, Clans, Supplies OR Megacredits
 
 ### Collector Behavior
+
+***
+
 **Where will the pilot look for potential source planets?**
 * Scope Range: 
   * auto: Depending on how many collectors are active within the default range (=max warp distance) of the base, scope range is adjusted. If there are more than 2 collectors active, the default range is doubled. If there are more than 4 active, the default range is tripled.
