@@ -2,8 +2,7 @@
 
 Auto-pilot ships (APS) using the **distributor module** search for planets with excess resources (sources) and deliver them to places where they lack (sinks).
 ## Distributor Modes
-* Clans
-* Neutronium
+Distribute colonist clans or neutronium
 ## Distributor Behavior
 
 ***
@@ -31,18 +30,8 @@ Auto-pilot ships (APS) using the **distributor module** search for planets with 
   * Planets that offer excess of the resource in demand at the sink planet are considered potential sources and are categorized in two groups:
     1. Those that offer excess that will satisfy the demand of the sink
     2. Those that offer excess that won't satisfy the demand, but the excess fits or surmounts the minimum capacity
-  
-
-  * The first planet that passes subsequent tests (security, mission conflicts), will be selected as mission destination.
-
-**Which source planet will be selected?**
-* Source determination
-  * Planets within scope range (=potential sources) will be categorized into three groups:
-    1. Those that offer a full load of the requested resource
-    2. Those that offer a minimum load (default= 50% capacity)
-    3. Those that offer less than a minimum load
-  * Planets of a group are sorted by turn-distance - from closest to furthest - and the groups are concatenated in the order mentioned above.
-  * The first planet that passes subsequent tests (security, mission conflicts), will be selected as mission destination.
+  * The route distance (ship -> source -> sink) is calculated for each source and the groups are sorted by ascending distance.
+  * The first planet that passes subsequent tests (security, mission conflicts), will be selected as secondary mission destination.
 
 ***
 
