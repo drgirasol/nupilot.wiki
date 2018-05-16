@@ -16,7 +16,7 @@ Distribute colonist clans or neutronium
 
 **Which sink planet will be selected?**
 * Sink determination
-  * All planets that are at least in demand of the minimum capacity of the selected resource are considered potential sinks and are categorized into two groups:
+  * All planets that are in demand of the selected resource are considered potential sinks and are categorized into two groups:
     1. Those that are within scope range
     2. Those that are outside the scope range
   * Each group is sorted by turn-distance - from closest to furthest.
