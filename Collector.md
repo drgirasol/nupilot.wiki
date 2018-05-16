@@ -2,7 +2,7 @@
 
 Auto-pilot ships (APS) using the **collector module** have a fixed base to which a selected resource will be transported.
 ### Collector Modes
-* Focus on Neutronium, Duranium, Tritanium, Molybdenum, Clans, Supplies OR Megacredits
+* Focus on Neutronium, Duranium, Tritanium, Molybdenum, Clans, Supplies OR Megacredits.
 
 ### Collector Behavior
 
@@ -10,8 +10,8 @@ Auto-pilot ships (APS) using the **collector module** have a fixed base to which
 
 **Where will the pilot look for potential source planets?**
 * Scope Range: 
-  * auto: Depending on how many collectors are active within the default range (=max warp distance) of the base, scope range is adjusted. If there are more than 2 collectors active, the default range is doubled. If there are more than 4 active, the default range is tripled.
-  * user setting: A general scope range can be set by the user (-> Dashboard -> nuPilot).
+  * **Auto**: Depending on how many collectors are active within the default range (=max warp distance) of the base, scope range is adjusted. If there are more than 2 collectors active, the default range is doubled. If there are more than 4 active, the default range is tripled.
+  * **User setting**: A general scope range can be set by the user (-> Dashboard -> nuPilot).
 
 ***
 
@@ -28,6 +28,6 @@ Auto-pilot ships (APS) using the **collector module** have a fixed base to which
 
 **What will be loaded?**
 * Loading procedure
-  * In case the destination planet offers a full load, cargo capacity will be filled with the requested resource
+  * In case the destination planet offers a full load, cargo capacity will be filled with the requested resource.
   * In case the destination planet offers only a minimum load, available units of the requested resource will be loaded. If a mineral was requested, any free cargo capacity will be filled with other minerals in a sequence, that reflects the situation at base (e.g. if molybdenum was requested and there is plenty of tritanium at base, all molybdenum will be loaded and the remaining space will be filled with duranium. Only if that doesn't use up all cargo space, tritanium will also be loaded).
 * Collectors always sell supplies and load available megacredits at the destination planet, except if there are bovinoid natives.
