@@ -1,4 +1,4 @@
-The following settings are accessible in the planets Dashboard (nuPilot >>):
+The following settings can be accessed through the dashboard (nuPilot >>):
 ## General Settings
 * Display planetary info and indicators (On / Off)
 * Display ship indicators (On / Off)
@@ -11,5 +11,12 @@ The following settings are accessible in the planets Dashboard (nuPilot >>):
   * Supplies: for Planets / for Planets with Starbase
   * Fuel: for Planets / for Planets with Starbase / for Planets marked as Fort
 ## Collector Settings
-
+* Scope Range
+  * Auto: see collector details
+  * Range: The radius in light years in which the nuPilot will look for resources.
+* Minimum Capacity: The minimum capacity (cargo / fuel / megacredits) a nuPilot should use for a mission. 1 for 100 % (only collect full cargo loads), 0.9 for 90 %, etc.
 ## Distributor Settings
+* Scope Range
+  * Auto: see distributor details
+  * Range: The radius in light years in which the nuPilot will look for resources.
+* Minimum Capacity: The minimum capacity (cargo / fuel / megacredits) a nuPilot should use for a mission. 1 for 100 % (only distribute full cargo loads), 0.9 for 90 %, etc.
