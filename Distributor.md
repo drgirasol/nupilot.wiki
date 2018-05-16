@@ -37,8 +37,4 @@ Distribute colonist clans or neutronium
 
 **What will be loaded?**
 * Loading procedure
-  * In case the destination planet offers a full load, cargo capacity will be filled with the requested resource.
-  * In case the destination planet offers only a minimum load, available units of the requested resource will be loaded. If a mineral was requested, any free cargo capacity will be filled with other minerals in a sequence, that reflects the situation at base (e.g. if molybdenum was requested and there is plenty of tritanium at base, all molybdenum will be loaded and the remaining space will be filled with duranium. Only if that doesn't use up all cargo space, tritanium will also be loaded).
-* Collectors always sell supplies (except if there are bovinoid natives) and load available megacredits at the destination planet.
-
-* When a distributor is activated and a (primary) destination has been selected, the required amount of the object of interest (e.g. Clans) is known. If the planet at the current position provides enough excess of that object, it will be loaded and the ship proceeds to the (primary) destination. If the available excess is not enough, the distributor will determine a secondary destination where excess is available and proceed to this location. This will be repeated until either the full cargo capacity is used or the demand is present in the cargo hold. In both cases the distributor proceeds to the (primary) destination.
+  * A distributor will load at least as much of the resource to reach minimum cargo capacity. If the demand of all planets within scope range of the sink planet is higher, the corresponding amount will be loaded. If the demand of the sink planet is higher, the corresponding amount will be loaded. Upper limit is the cargo capacity of the ship.
