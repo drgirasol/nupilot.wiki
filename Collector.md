@@ -9,6 +9,9 @@ Auto-pilot ships (APS) using the **collector module** have a fixed base to which
 * Scope Range: 
   * auto: Depending on how many collectors are active within the default range (=max warp distance) of the base, scope range is adjusted. If there are more than 2 collectors active, the default range is doubled. If there are more than 4 active, the default range is tripled.
   * user setting: A general scope range can be set by the user (-> Dashboard -> nuPilot).
+
+***
+
 **Which source planet will be selected?**
 * Source determination
   * Planets within scope range (=potential sources) will be categorized into three groups:
@@ -17,6 +20,9 @@ Auto-pilot ships (APS) using the **collector module** have a fixed base to which
     3. Those that offer less than a minimum load
   * Corresponding source are sorted by turn-distance - from closest to furthest and the three groups are concatenated in the order mentioned above.
   * The first planet that passes subsequent tests (security, mission conflicts), will be selected as mission destination.
+
+***
+
 **What will be loaded?**
 * Loading procedure
   * In case the destination planet offers a full load, cargo capacity will be filled with the requested resource
