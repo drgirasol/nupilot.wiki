@@ -5,4 +5,20 @@ Auto-pilot ships (APS) using the **collector module** have a fixed base to which
 * Focus on Neutronium, Duranium, Tritanium, Molybdenum, Clans, Supplies OR Megacredits
 
 ### Collector Behavior
-* Will load resources in a sequence reflecting the situation at base (i.e. load first what is most scarce)
+**Where will the pilot look for potential source planets?**
+* Scope Range: 
+  * auto: Depending on how many collectors are active within the default range (=max warp distance) of the base, scope range is adjusted. If there are more than 2 collectors active, the default range is doubled. If there are more than 4 active, the default range is tripled.
+  * user setting: A general scope range can be set by the user (-> Dashboard -> nuPilot).
+**Which source planet will be selected?**
+* Source determination
+  * Planets within scope range (=potential sources) will be categorized into three groups:
+    1. Those that offer a full load of the requested resource
+    2. Those that offer a minimum load (default= 50% capacity)
+    3. Those that offer less than a minimum load
+  * Corresponding source are sorted by turn-distance - from closest to furthest and the three groups are concatenated in the order mentioned above.
+  * The first planet that passes subsequent tests (security, mission conflicts), will be selected as mission destination.
+**What will be loaded?**
+* Loading procedure
+  * In case the destination planet offers a full load, cargo capacity will be filled with the requested resource
+  * In case the destination planet offers only a minimum load, available units of the requested resource will be loaded. If a mineral was requested, any free cargo capacity will be filled with other minerals in a sequence, that reflects the situation at base (e.g. if molybdenum was requested and there is plenty of tritanium at base, all molybdenum will be loaded and the remaining space will be filled with duranium. Only if that doesn't use up all cargo space, tritanium will also be loaded).
+* Collectors always sell supplies and load available megacredits at the destination planet, except if there are bovinoid natives.
