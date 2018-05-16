@@ -21,8 +21,8 @@ Auto-pilot ships (APS) using the **collector module** have a fixed base to which
     1. Those that offer a full load of the requested resource
     2. Those that offer a minimum load (default= 50% capacity)
     3. Those that offer less than a minimum load
-  * Planets of a group are sorted by turn-distance - from closest to furthest - and the groups are concatenated in the order mentioned above.
-  * The first planet that passes subsequent tests (security, mission conflicts), will be selected as mission destination.
+  * The first two groups are combined in one list and sorted by turn-distance while full load sources are always put before minimum load sources. The third group is sorted by turn-distance and appended to the former list.
+  * The first planet of this combined list that passes subsequent tests (security, mission conflicts), will be selected as mission destination.
 
 ***
 
