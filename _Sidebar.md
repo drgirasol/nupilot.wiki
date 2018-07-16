@@ -1,5 +1,5 @@
 ## [Home](https://github.com/drgirasol/nupilot/wiki)
-### [General Settings](https://github.com/drgirasol/nupilot/wiki/Settings)
+### [Settings](https://github.com/drgirasol/nupilot/wiki/Settings)
 ### [Activation](https://github.com/drgirasol/nupilot/wiki/Activation)
 ### [Modules](https://github.com/drgirasol/nupilot/wiki/Modules)
 * [Alchemist](https://github.com/drgirasol/nupilot/wiki/Alchemist)
