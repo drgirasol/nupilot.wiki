@@ -5,7 +5,7 @@ nuPilot is a userscript providing different basic ship and planet routines for p
 > "To any vessels within range - I hope this message reaches you. I'm an HD25 isomorphic projection. There's been an accident. My crew is dead; I'm alone. Please, help me!"
 
 ## General Settings
-There are [settings](https://github.com/drgirasol/nupilot/wiki/General-Settings) to modify functionality of the userscript (visual aids, planetary management) as well as to set certain default values that modify the behaviour of the auto pilot ships (APS). You can find those in the game dashboard.
+There are [settings](https://github.com/drgirasol/nupilot/wiki/Settings) to modify functionality of the userscript (visual aids, planetary management) as well as to set certain default values that modify the behaviour of the auto pilot ships (APS). You can find those in the game dashboard.
 
 ## Ship Mission Modules
 For ships in orbit of an owned planet one of several [auto-pilot modules](https://github.com/drgirasol/nupilot/wiki/Modules) can be activated:
