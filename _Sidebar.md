@@ -9,3 +9,7 @@
 * [Expander](https://github.com/drgirasol/nupilot/wiki/Expander)
 * [Terraformer](https://github.com/drgirasol/nupilot/wiki/Terraformer)
 * [Hizzzer](https://github.com/drgirasol/nupilot/wiki/Hizzzer)
+### [Planetary Manager](https://github.com/drgirasol/nupilot/wiki/Planetary-Manager)
+### Visual Accessoires
+* [Planet Indicators](https://github.com/drgirasol/nupilot/wiki/Planet-Indicators)
+* [Ship Indicators](https://github.com/drgirasol/nupilot/wiki/Ship-Indicators)
