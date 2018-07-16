@@ -14,7 +14,7 @@ To find a construction site, the planetary manager, the planet's populations, ta
 * Using the [planetary manager](https://github.com/drgirasol/nupilot/wiki/Planetary-Manager) a planet can be marked to build a starbase. **Orbital Development Builders** will recognize any deficiency in minerals and MCs and include the planet as potential target.
 * Using the [planetary manager](https://github.com/drgirasol/nupilot/wiki/Planetary-Manager) a planet can be marked to be fortified. If a starbase is present **Orbital Development Builders** will recognize any deficiency in minerals and MCs and include the planet as potential target.
 * **Fleet Development Builders** currently recognize any planet with starbase not marked as fort as potential target.
-## Prioritzing
+## Prioritizing
 ### Planetary Development Builders
 Currently, potential targets for **Planetary Development Builders** are prioritized in the following order:
 1. Planets with natives (except amorphous) with government higher than feudal
