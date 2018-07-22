@@ -9,13 +9,13 @@
   * delivers resources to starbases expected to build ships
 ## Finding Construction Sites
 To find a construction site, the planetary manager, the planet's populations, taxation and structure targets are taken into account.
-**Planetary Development Builders**
+### **Planetary Development Builders**
 * If auto-build targets are set (either manually or by the planetary manager) and they haven't been met yet, corresponding planets will be included as potential construction site.
 * Similarly, if the planet inhabits natives and does not have enough colonists to receive the full benefits (taxes or supplies), corresponding planets will be included as potential targets.
-**Orbital Development Builders**
+### **Orbital Development Builders**
 * Using the [planetary manager](https://github.com/drgirasol/nupilot/wiki/Planetary-Manager) a planet can be marked to build a starbase. Any deficiency in minerals and MCs will be recognized and corresponding planets will be included as potential targets.
 * Using the [planetary manager](https://github.com/drgirasol/nupilot/wiki/Planetary-Manager) a planet can be marked to be fortified. If a starbase is present any deficiency in minerals and MCs will be recognized and corresponding planets will be included as potential targets.
-**Fleet Development Builders**
+### **Fleet Development Builders**
 * currently any planet with starbase not marked as fort will be recognized as potential target.
 ## Prioritizing
 ### Planetary Development Builders
