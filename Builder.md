@@ -5,8 +5,9 @@
 * Orbital Development (bab)
   * delivers resources to construct a starbase
   * delivers resources to fortify a starbase
-* Fleet Development (shb)
-  * delivers resources to starbases expected to build ships
+* Fleet Development (shb + fib)
+  * delivers resources to starbases expected to build ships (shb)
+  * will produce fighters using "lfm" friendly-code and fill starbases and other carriers (corresponding races only)
 ## Finding Construction Sites
 To find a construction site, the planetary manager, the planet's populations, taxation and structure targets are taken into account.
 ### Planetary Development Builders
