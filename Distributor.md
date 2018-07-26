@@ -2,7 +2,8 @@
 
 Auto-pilot ships (APS) using the **distributor module** search for planets with excess resources (sources) and deliver them to places where they lack (sinks).
 ## Distributor Modes
-Distribute colonist clans or neutronium
+* Distribute colonist clans to planets with natives
+* Distribute neutronium
 ## Distributor Behavior
 
 ***
