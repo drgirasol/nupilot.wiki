@@ -16,13 +16,17 @@ Auto-pilot ships (APS) using the **distributor module** search for planets with 
 ***
 
 **Which sink planet will be selected?**
-* Sink determination
-  * All planets that are in demand of the selected resource are considered potential sinks and are categorized into two groups:
-    1. Those that are within scope range
-    2. Those that are outside the scope range
-  * Each group is sorted by turn-distance - from closest to furthest.
-  * The first list of potential sinks is used to check if an adequate source planet exists. If there is no potential sink within scope range the second list will be used.
-  * The first planet for which an adequate source could be determined and that passes subsequent tests (security, mission conflicts), will be selected as mission destination.
+* Potential sinks
+  * Clan distribution: All planets within scope range that inhabit natives are potential sinks
+  * Neutronium distribution: All planets within scope range that are in demand are considered potential sinks
+* Sink classification and prioritization
+  * Clan distribution: 3 classes, prioritized in the following order, all sinks sorted by distance to APS
+    * Planets inhabiting natives with government level higher than 5 (feudal)
+    * Planets inhabiting technological advanced natives
+    * Planets inhabiting natives to which none of the above applies
+  * Neutronium distribution: only one class, no prioritization, all sinks sorted by distance to APS
+* Sink selection
+  * The first sink for which an adequate source could be determined and that passes subsequent tests (security, mission conflicts), will be selected as mission destination.
 
 ***
 
