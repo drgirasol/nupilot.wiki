@@ -27,6 +27,8 @@ Auto-pilot ships (APS) using the **distributor module** search for planets with 
   * Neutronium distribution: only one class, no prioritization, all sinks sorted by distance to APS
 * Sink selection
   * The first sink for which an adequate source could be determined and that passes subsequent tests (security, mission conflicts), will be selected as mission destination.
+* Fall-Back
+  * In case there are no valid sinks within scope range, two sinks from outside the scope range are included if an appropriate source can be located.
 
 ***
 
