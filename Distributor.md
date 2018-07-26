@@ -23,6 +23,7 @@ Auto-pilot ships (APS) using the **distributor module** search for planets with 
 * Sink classification and prioritization
   * Clan distribution: 3 classes, prioritized in the following order, all sinks sorted by distance to APS
     * Planets inhabiting natives with government level higher than 5 (feudal)
+    * Planets inhabiting bovinoid natives
     * Planets inhabiting technological advanced natives
     * Planets inhabiting natives to which none of the above applies
   * Neutronium distribution: only one class, no prioritization, all sinks sorted by distance to APS
