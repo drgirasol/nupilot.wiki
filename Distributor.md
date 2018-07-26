@@ -19,6 +19,7 @@ Auto-pilot ships (APS) using the **distributor module** search for planets with 
 * Potential sinks
   * Clan distribution: All planets within scope range that inhabit natives are potential sinks
   * Neutronium distribution: All planets within scope range that are in demand are considered potential sinks
+  * Low-demand-cut-off: Demand must be at least half of minimum capacity to qualify as actual sink
 * Sink classification and prioritization
   * Clan distribution: 3 classes, prioritized in the following order, all sinks sorted by distance to APS
     * Planets inhabiting natives with government level higher than 5 (feudal)
