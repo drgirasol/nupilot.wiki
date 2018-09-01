@@ -6,6 +6,9 @@ Auto-pilot ships (APS) using the **collector module** have a fixed base to which
 
 ## Collector Behavior
 
+### Base (sink) selection
+Manual selection: Select a planet as target of the ship you want to 
+
 ***
 
 **Where will the pilot look for potential source planets?**
