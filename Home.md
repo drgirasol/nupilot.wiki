@@ -1,6 +1,7 @@
 # nuPilot Wiki
 
 nuPilot is a userscript providing different basic ship and planet routines for players @ [planets.nu](http://planets.nu/)
+NOTE: nuPilot is still in a experimental phase - use at your own risk!
 
 > "To any vessels within range - I hope this message reaches you. I'm an HD25 isomorphic projection. There's been an accident. My crew is dead; I'm alone. Please, help me!"
 
