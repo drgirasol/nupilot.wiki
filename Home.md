@@ -1,4 +1,4 @@
-NOTE: nuPilot is still in a experimental phase - use at your own risk!
+NOTE: nuPilot is still in an experimental phase - use at your own risk!
 # nuPilot Wiki
 
 nuPilot is a userscript providing different basic ship and planet routines for players @ [planets.nu](http://planets.nu/)
