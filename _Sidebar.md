@@ -1,7 +1,7 @@
 ## [Home](https://github.com/drgirasol/nupilot/wiki)
 ### [Settings](https://github.com/drgirasol/nupilot/wiki/Settings)
 ### [Activation](https://github.com/drgirasol/nupilot/wiki/Activation)
-### [Module Overview](https://github.com/drgirasol/nupilot/wiki/Module-Overview)
+### [Modules](https://github.com/drgirasol/nupilot/wiki/Module-Overview)
 * [Alchemist](https://github.com/drgirasol/nupilot/wiki/Alchemist)
 * [Builder](https://github.com/drgirasol/nupilot/wiki/Builder)
 * [Collector](https://github.com/drgirasol/nupilot/wiki/Collector)
