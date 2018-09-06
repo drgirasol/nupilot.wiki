@@ -9,7 +9,8 @@
   * delivers resources to starbases expected to build ships (shb)
   * will produce fighters using "lfm" friendly-code and fill starbases and other carriers (fib)
 ## Finding Construction Sites
-To find a construction site, the planetary manager, the planet's populations, taxation and structure targets are taken into account.
+* Manually (stb + shb): Select the desired construction site as ship target and activate builder mode.
+* Automatically: To find a construction site, the planetary manager, the planet's populations, taxation and structure targets are taken into account.
 ### Planetary Development Builders
 * If auto-build targets are set (either manually or by the planetary manager) and they haven't been met yet, corresponding planets will be included as potential construction site.
 ### Orbital Development Builders
