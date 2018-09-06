@@ -9,7 +9,7 @@ nuPilot is a userscript providing different basic ship and planet routines for p
 There are [settings](https://github.com/drgirasol/nupilot/wiki/Settings) to modify functionality of the userscript (visual aids, planetary management) as well as to set certain default values that modify the behaviour of the auto pilot ships (APS). You can find those in the game dashboard.
 
 ## Ship Mission Modules
-For ships in orbit of an owned planet one of several [auto-pilot modules](https://github.com/drgirasol/nupilot/wiki/Modules) can be activated:
+For ships in orbit of an owned planet one of several [auto-pilot modules](https://github.com/drgirasol/nupilot/wiki/Module-Overview) can be activated:
 [Alchemist](https://github.com/drgirasol/nupilot/wiki/Alchemist), [Builder](https://github.com/drgirasol/nupilot/wiki/Builder), [Collector](https://github.com/drgirasol/nupilot/wiki/Collector), [Distributor](https://github.com/drgirasol/nupilot/wiki/Distributor), [Expander](https://github.com/drgirasol/nupilot/wiki/Expander), [Terraformer](https://github.com/drgirasol/nupilot/wiki/Terraformer), [Hizzzer](https://github.com/drgirasol/nupilot/wiki/Hizzzer)
 
 ### Activation / Deactivation
