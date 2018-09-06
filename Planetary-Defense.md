@@ -3,7 +3,7 @@
   * they have set the FC to "lfm" 
   * they are equipped with torpedo tubes
   * they are damaged
-* The planetary defense manager will add their resource demand to the planetary resource balance, thus allocating corresponding resources to build fighters and torpedoes or repair damage with supplies.
+* The planetary defense manager will add their resource demand to the planetary resource balance, thus allocating corresponding resources to build fighters and torpedoes or to repair damage with supplies.
 ## Options (default: off)
 * build starbase (SB): Marks the planet as construction site, thus as potential mission destination for Builders
 * fortify: Marks the planet as high priority planet.
