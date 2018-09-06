@@ -1,5 +1,5 @@
 ## General Behaviour
-* Ships that are currently stationed in orbit of the planet are recognized by the planetary defense manager if 
+* Ships that are currently stationed in orbit of the planet are recognized by the planetary defense manager if...
   * they have set the FC to "lfm" 
   * they are equipped with torpedo tubes
   * they are damaged
