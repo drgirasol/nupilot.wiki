@@ -7,7 +7,8 @@ Auto-pilot ships (APS) using the **collector module** have a fixed base to which
 ## Collector Behavior
 
 ### Base (sink) selection
-By default, the planet where the ship you want to use as collector APS is activated will be selected as base (sink). By selecting a planet as target of the current ship and activating collection mode, the chosen planet will be set as base and the collector APS will start to collect the corresponding resource for this planet.
+* By default, the planet where the ship you want to use as collector APS is activated will be selected as base (sink). 
+* By selecting a planet as target of the current ship and activating collection mode, the chosen planet will be set as base and the collector APS will start to collect the corresponding resource for this planet.
 
 ***
 
