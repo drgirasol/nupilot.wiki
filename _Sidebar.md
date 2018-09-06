@@ -12,6 +12,9 @@
   * [Hizzzer](https://github.com/drgirasol/nupilot/wiki/Hizzzer)
   * [Terraformer](https://github.com/drgirasol/nupilot/wiki/Terraformer)
 ### [Planetary Manager](https://github.com/drgirasol/nupilot/wiki/Planetary-Manager)
+* [Defense](https://github.com/drgirasol/nupilot/wiki/Planetary-Defense)
+* [Taxation](https://github.com/drgirasol/nupilot/wiki/Planetary-Taxation)
+* [Production](https://github.com/drgirasol/nupilot/wiki/Planetary-Production)
 ### Visual Accessoires
 * [Planet Indicators](https://github.com/drgirasol/nupilot/wiki/Planet-Indicators)
 * [Ship Indicators](https://github.com/drgirasol/nupilot/wiki/Ship-Indicators)
