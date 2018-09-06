@@ -14,7 +14,7 @@ Select the desired construction site as ship target and activate builder mode.
 ### Automatically
 To find a construction site, the planetary manager, the planet's populations, taxation and structure targets are taken into account.
 #### Planetary Development Builders
-* If auto-build targets are set (either manually or by the planetary manager) and they haven't been met yet, corresponding planets will be included as potential construction site.
+* If auto-build targets are set (either manually or by the [planetary manager](https://github.com/drgirasol/nupilot/wiki/Planetary-Manager)) and they haven't been met yet, corresponding planets will be included as potential construction site.
 #### Orbital Development Builders
 * Using the [planetary manager](https://github.com/drgirasol/nupilot/wiki/Planetary-Manager) a planet can be marked to build a starbase. Any deficiency in minerals and MCs will be recognized and corresponding planets will be included as potential targets.
 * Using the [planetary manager](https://github.com/drgirasol/nupilot/wiki/Planetary-Manager) a planet can be marked to be fortified. If a starbase is present any deficiency in minerals and MCs will be recognized and corresponding planets will be included as potential targets.
