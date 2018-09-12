@@ -15,6 +15,7 @@ The planetary manager will set the build target for mines if
 * no build target is set or the target has been reached 
 AND
 * there are 50 or more factories present or the maximum number of factories have been built
+
 The planetary manager will categorize planets according to their mineral value into three classes.
 * On planets of low mineral value, a maximum of 50 mines will be build
   * If there are less than 50 colonist clans, the build target is set to the number of colonist clans. 
