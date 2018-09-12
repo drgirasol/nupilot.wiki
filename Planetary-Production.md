@@ -8,12 +8,15 @@
 ### Factories
 The planetary manager will set the build target for factories if
 * no build target is set or the target has been reached
+
 The planetary manager will set an initial target of 
 * to the number of colonist clans if there are less than 50 clans
 * 50 factories if there are 50 or more colonist clans
+
 Subsequently, the planetary manager will set the build target only after 50 or more mines have been built
 * by 25 factories / turn up to 100 factories
 * by 25 factories / turn up to maximum in case of planets with starbases or marked as fort
+
 If the necessary resources are present to build more than 25 per turn, the build target is set accordingly.
 ### Mines
 The planetary manager will set the build target for mines if 
